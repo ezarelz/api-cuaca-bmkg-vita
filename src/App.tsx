@@ -121,7 +121,7 @@ export default function App() {
             <button
               type='submit'
               disabled={loading}
-              className='rounded-xl bg-[var(--accent)] px-4 py-2 text-sm font-semibold text-black shadow-sm transition-transform hover:scale-[1.02] active:scale-[0.98] disabled:opacity-60'
+              className='rounded-xl bg-[var(--accent)] px-4 py-2 text-sm font-semibold text-amber-800 shadow-sm transition-transform hover:scale-[1.02] active:scale-[0.98] disabled:opacity-60'
             >
               {loading ? 'Memuat...' : 'Refresh'}
             </button>
