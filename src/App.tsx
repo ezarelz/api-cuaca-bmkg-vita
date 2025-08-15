@@ -116,6 +116,7 @@ export default function App() {
               <option value='31.73.05.1001'>
                 Jakarta Barat — 31.73.05.1001
               </option>
+              <option value='31.74.08.1001'>Pancoran — 31.74.08.1001</option>
               <option value='36.03.28.1002'>Tangerang — 36.03.28.1002</option>
             </select>
             <button
